@@ -1,0 +1,7 @@
+{
+  "name": "Nexora AI - Next-Gen Technology Solutions",
+  "description": "Nexora provides AI-based software solutions for recruitment, education, automation, and enterprise digital transformation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
